@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Quantum Computing Jobs — 2026
 
-<sub><small>Last updated: Nov 29, 2026 at 20:27 UTC</small></sub>
+<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
 
 Daily quantum computing jobs curated by Jobs in Quantum.
 Updated daily by [Jobs in Quantum](https://jobsinquantum.com?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs).
@@ -12,8 +12,8 @@ Visit [Jobs in Quantum](https://jobsinquantum.com?utm_source=github&utm_medium=r
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
-| **[Ionq](https://jobsinquantum.com/jobs/ionq-technical-communications-writer-quantum-r-and-d-5071f2f7?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Technical Communications Writer - Quantum R&D](https://jobsinquantum.com/jobs/ionq-technical-communications-writer-quantum-r-and-d-5071f2f7?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Boston, Massachusetts, United States | On Site | Full Time | Nov 29 |
-| **[Ionq](https://jobsinquantum.com/jobs/ionq-technical-programme-manager-manufacturing-and-deployment-6ce42611?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Technical Programme Manager, Manufacturing and Deployment](https://jobsinquantum.com/jobs/ionq-technical-programme-manager-manufacturing-and-deployment-6ce42611?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Bothell, Washington, United States | On Site | Full Time | Nov 29 |
+| **[Ionq](https://jobsinquantum.com/jobs/ionq-technical-communications-writer-quantum-r-and-d-5071f2f7?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Technical Communications Writer - Quantum R&D](https://jobsinquantum.com/jobs/ionq-technical-communications-writer-quantum-r-and-d-5071f2f7?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Boston, Massachusetts, United States | On Site | Full Time | Dec 1 |
+| **[Ionq](https://jobsinquantum.com/jobs/ionq-technical-programme-manager-manufacturing-and-deployment-6ce42611?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Technical Programme Manager, Manufacturing and Deployment](https://jobsinquantum.com/jobs/ionq-technical-programme-manager-manufacturing-and-deployment-6ce42611?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Bothell, Washington, United States | On Site | Full Time | Dec 1 |
 | **[IonQ](https://jobsinquantum.com/jobs/ionq-senior-qpu-design-engineer-7d78555b?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Senior QPU Design Engineer](https://jobsinquantum.com/jobs/ionq-senior-qpu-design-engineer-7d78555b?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Bothell, Washington, United States | On Site | Full Time | Nov 27 |
 | **[Infleqtion](https://jobsinquantum.com/jobs/infleqtion-photonics-engineer-746f87b0?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[Photonics Engineer](https://jobsinquantum.com/jobs/infleqtion-photonics-engineer-746f87b0?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | Kidlington, United Kingdom (Hybrid) | On Site | Full Time | Nov 26 |
 | **[Quantinuum](https://jobsinquantum.com/jobs/quantinuum-it-infrastructure-engineer-ii-1122-9d986cad?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | **[IT Infrastructure Engineer II - 1122](https://jobsinquantum.com/jobs/quantinuum-it-infrastructure-engineer-ii-1122-9d986cad?utm_source=github&utm_medium=repo&utm_campaign=github-quantum-jobs)** | US Broomfield, CO | On Site | Full Time | Nov 25 |
@@ -70,7 +70,7 @@ _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-11-29 archive](archive/2026-11-29.md)
+- [2026-12-01 archive](archive/2026-12-01.md)
 
 ## About This Repository
 
